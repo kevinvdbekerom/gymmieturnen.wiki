@@ -19,6 +19,7 @@ MVC-pattern, developed in Ruby. Sinatra als framework voor webserver.
 # Planning
 ### 2016
 * Week 52: Home page
+
 ### 2017
 * Week 01: Model
 * week 02: List of Groups, List of Members, Add/remove Groups, Add/move Members

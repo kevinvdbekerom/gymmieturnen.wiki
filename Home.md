@@ -19,11 +19,11 @@ MVC-pattern, developed in Ruby. Sinatra als framework voor webserver.
 # Planning
 ### 2016
 * Week 51: Project Setup
- ** IDE
- ** Ruby 
- ** Gem/Bundler/etc
- ** Gemspec etc
- ** Folder structure
+ * IDE
+ * Ruby 
+ * Gem/Bundler/etc
+ * Gemspec etc
+ * Folder structure
 
 
 * Week 52: Home page

@@ -18,7 +18,7 @@ MVC-pattern, developed in Ruby. Sinatra als framework voor webserver.
 
 # Planning
 ### 2016
-* Week 51: Project Setup
+* Week 51: Project Setup [DONE]
  * IDE
  * Ruby 
  * Gem/Bundler/etc
@@ -26,10 +26,15 @@ MVC-pattern, developed in Ruby. Sinatra als framework voor webserver.
  * Folder structure
 
 
-* Week 52: Home page
+* Week 52: Home page [DONE]
 
 ### 2017
-* Week 01: Model
+* Week 01: Model [DONE]
 * week 02: List of Groups, List of Members, Add/remove Groups, Add/move Members
 * week 03: Gymmie data, List/Grid (visualization) of Gymmies.
+ * Catalog of gymmies [DONE]
+ * Render gymmie from model [DONE]
+ * Render list of gymmies [DONE]
+ * Sort/Filter
+ 
 * week 04: Add/remove Gymmies to/from Members

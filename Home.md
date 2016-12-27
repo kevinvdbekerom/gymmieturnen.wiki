@@ -16,25 +16,31 @@ MVC-pattern, developed in Ruby. Sinatra als framework voor webserver.
 * Visualization of Gymmies for Member
 * Visualization of Gymmies in Group
 
-# Planning
+# Planning - TODOs
 ### 2016
-* Week 51: Project Setup [DONE]
- * IDE
- * Ruby 
- * Gem/Bundler/etc
- * Gemspec etc
- * Folder structure
+* Project Setup [DONE]
 
+* Home page [DONE]
 
-* Week 52: Home page [DONE]
+* Model [DONE]
+* CRUD group
+ * show groups
+ * add group
+ * remove group
+* CRUD members
+ * show member details including grid of obtained gymmies
+ * add member to group
+ * move member from group A to group B
+ * delete member (move to permanent "deleted" group)
+ * Change member details
 
-### 2017
-* Week 01: Model [DONE]
-* week 02: List of Groups, List of Members, Add/remove Groups, Add/move Members
-* week 03: Gymmie data, List/Grid (visualization) of Gymmies.
+* Gymmies management
  * Catalog of gymmies [DONE]
  * Render gymmie from model [DONE]
  * Render list of gymmies [DONE]
- * Sort/Filter
- 
-* week 04: Add/remove Gymmies to/from Members
+ * Sort/Filter [Filtering DONE]
+ * Add gymmies to member
+ * Remove gymmies from member
+ * Group view gymmies add/delete page
+
+* Make subgroups within a Group

@@ -23,10 +23,10 @@ MVC-pattern, developed in Ruby. Sinatra als framework voor webserver.
 * Home page [DONE]
 
 * Model [DONE]
-* CRUD group
- * show groups
- * add group
- * remove group
+* CRUD group 
+ * show groups [DONE]
+ * add group [DONE]
+ * remove group 
 * CRUD members
  * show member details including grid of obtained gymmies
  * add member to group
